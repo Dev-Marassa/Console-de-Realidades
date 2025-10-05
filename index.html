@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Console de Realidades</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet"> 
+
+        <link rel="stylesheet" href="src/css/reset.css">
+        <link rel="stylesheet" href="src/css/style.css">
+        <link rel="stylesheet" href="src/css/responsivo.css">
+        
+</head>
+
+<body>
+    <header class="header">
+        <img src="src/image/Console de Realidades logo.png" alt="logo" class="logo">
+        
+        <h1>Console de Realidades</h1>
+
+        <p class="subtitle">Conecte sua imaginação à realidade digital. Crie mundos e paisagens através de simulações com o poder da IA.</p>
+    </header>
+
+    <main class="container">
+        <section class="card main-card">
+            <h2 class="card-header">Imagine. Digite. Assista à simulação ganhar vida.</h2>
+            <form class="form-group">
+                <textarea id="description"
+                    placeholder="Ex: Uma metrópole neon à noite, com ruas chuvosas refletindo luzes holográficas." rows="5"></textarea>
+                <button id="generate-btn" class="btn-magic">
+                    <span id="btn-text">Iniciar Simulação</span>
+                </button>
+            </form>
+        </section>
+        <section id="preview-section" class="preview-card"></section>
+        <section id="code-output" class="code-grid">
+            <div class="card code-card">
+                <h3 class="code-title">Código HTML</h3>
+                <pre id="html-code" class="code-block"></pre>
+            </div>
+
+            <div class="card code-card">
+                <h3 class="code-title">Código CSS</h3>
+                <pre id="css-code" class="code-block"></pre>
+            </div>
+        </section>
+    </main>
+
+    <script src="src/js/index.js"></script>
+</body>
+
+</html>
